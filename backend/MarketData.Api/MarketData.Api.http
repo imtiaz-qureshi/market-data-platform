@@ -1,0 +1,6 @@
+@MarketData.Api_HostAddress = http://localhost:5044
+
+GET {{MarketData.Api_HostAddress}}/marketHub/negotiate?negotiateVersion=1
+Accept: application/json
+
+###
