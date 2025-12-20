@@ -112,7 +112,7 @@ The platform follows a microservices architecture with clear separation of conce
     "symbol": "AAPL",
     "price": 150.25,
     "volume": 1000,
-    "timestamp": "2024-12-18T10:30:00Z",
+    "timestamp": "2025-12-18T10:30:00Z",
     "vwap": 149.87
   }
   ```

@@ -534,7 +534,7 @@ kubectl get configmap market-data-config -o yaml > config-backup.yaml
 docker-compose down
 docker volume rm market-data_logs
 docker volume create market-data_logs
-docker run --rm -v market-data_logs:/data -v $(pwd):/backup alpine tar xzf /backup/logs-20241218.tar.gz -C /data --strip 1
+docker run --rm -v market-data_logs:/data -v $(pwd):/backup alpine tar xzf /backup/logs-20251218.tar.gz -C /data --strip 1
 docker-compose up -d
 ```
 

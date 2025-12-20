@@ -95,12 +95,12 @@ Real-time market data tick event broadcast to all connected clients.
   "symbol": "AAPL",
   "price": 150.25,
   "volume": 1000,
-  "timestamp": "2024-12-18T10:30:00.123Z",
+  "timestamp": "2025-12-18T10:30:00.123Z",
   "vwap": 149.87,
   "analytics": {
     "totalVolume": 125000,
     "tickCount": 125,
-    "lastUpdate": "2024-12-18T10:30:00.123Z"
+    "lastUpdate": "2025-12-18T10:30:00.123Z"
   }
 }
 ```
@@ -149,7 +149,7 @@ connection.onreconnected((connectionId) => {
   "error": {
     "code": "INTERNAL_SERVER_ERROR",
     "message": "An unexpected error occurred",
-    "timestamp": "2024-12-18T10:30:00.123Z",
+    "timestamp": "2025-12-18T10:30:00.123Z",
     "traceId": "0HN7SPBF4QK0J:00000001"
   }
 }
@@ -279,7 +279,7 @@ All API interactions are logged with structured logging:
 
 ```json
 {
-  "timestamp": "2024-12-18T10:30:00.123Z",
+  "timestamp": "2025-12-18T10:30:00.123Z",
   "level": "Information",
   "messageTemplate": "Tick processed for {Symbol}",
   "properties": {
