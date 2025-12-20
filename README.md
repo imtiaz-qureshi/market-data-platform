@@ -45,7 +45,7 @@ The platform follows a microservices architecture with clear separation of conce
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/imtiaz-qureshi/market-data-platform.git
    cd market-data-platform
    ```
 
